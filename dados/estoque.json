@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-30T18:55:42-03:00",
+  "gerado_em": "2026-11-30T19:10:41-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -123,6 +123,47 @@
       "novo_no_estoque": true,
       "destaque": true,
       "atualizado_em": "2026-11-30T14:43:58-03:00"
+    },
+    {
+      "id": "8715654",
+      "slug": "fiat-scudo-cargo-td-2023-8715654",
+      "status": "em_preparacao",
+      "titulo": "Fiat Scudo 2023",
+      "marca": "Fiat",
+      "modelo": "Scudo",
+      "versao": "Cargo Td",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2023,
+      "km": 27815,
+      "preco": 145900,
+      "preco_promocional": null,
+      "cor": "Branco",
+      "combustivel": "Diesel",
+      "cambio": "Manual",
+      "portas": 3,
+      "motor": "1.5",
+      "opcionais": [
+        "Freios ABS",
+        "Airbag motorista",
+        "Airbag passageiro",
+        "Assistente de partida em rampa",
+        "Direção Elétrica",
+        "Travas elétricas",
+        "Vidros elétricos",
+        "Vidros elétricos Traseiros",
+        "Auto Hold",
+        "Computador de bordo",
+        "Controle de estabilidade",
+        "Controle de tração",
+        "Porta copos"
+      ],
+      "fotos": [
+        "https://s3.carro57.com.br/FC/3586/8715654_0_W_6e67b1fa76.jpeg"
+      ],
+      "descricao": "Fiat Scudo 2023, branco, diesel, 27.815 km. Freios ABS, Airbag motorista, Airbag passageiro, Assistente de partida em rampa, Direção Elétrica, Travas elétricas, Vidros elétricos, Vidros elétricos Traseiros.",
+      "novo_no_estoque": true,
+      "destaque": true,
+      "atualizado_em": "2026-11-30T15:27:42-03:00"
     },
     {
       "id": "8710766",
@@ -1392,7 +1433,7 @@
       "descricao": "Royal Enfield Meteor 350 Fireball 2022, na cor amarela. Cruiser de estilo clássico e pilotagem confortável, ideal para o dia a dia e para a estrada. Motor monocilíndrico de 349 cc com partida elétrica, câmbio de 5 marchas e freios a disco com ABS. Moto em ótimo estado, pronta para rodar. Venha conferir de perto na Grid Automóveis, no Carlos Prates, em BH.",
       "novo_no_estoque": false,
       "destaque": false,
-      "atualizado_em": "2026-11-30T18:55:42-03:00",
+      "atualizado_em": "2026-11-30T19:10:41-03:00",
       "tipo_veiculo": "moto",
       "cilindrada": "349",
       "partida": "Elétrica"
