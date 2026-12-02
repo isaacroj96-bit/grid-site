@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-02T18:52:09-03:00",
+  "gerado_em": "2026-12-02T19:07:18-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -123,7 +123,7 @@
       "descricao": "Fiat Cronos 2022, cinza, flex, 39.768 km. IPVA Pago, Câmera de ré, Multimídia, Sensor de estacionamento, Rodas de liga leve, Freios ABS, Airbag motorista, Airbag passageiro.",
       "novo_no_estoque": true,
       "destaque": true,
-      "atualizado_em": "2026-12-02T15:35:28-03:00"
+      "atualizado_em": "2026-12-02T15:39:15-03:00"
     },
     {
       "id": "8715654",
@@ -1609,7 +1609,7 @@
       "descricao": "Royal Enfield Meteor 350 Fireball 2022, na cor amarela. Cruiser de estilo clássico e pilotagem confortável, ideal para o dia a dia e para a estrada. Motor monocilíndrico de 349 cc com partida elétrica, câmbio de 5 marchas e freios a disco com ABS. Moto em ótimo estado, pronta para rodar. Venha conferir de perto na Grid Automóveis, no Carlos Prates, em BH.",
       "novo_no_estoque": false,
       "destaque": false,
-      "atualizado_em": "2026-12-02T18:52:09-03:00",
+      "atualizado_em": "2026-12-02T19:07:18-03:00",
       "tipo_veiculo": "moto",
       "cilindrada": "349",
       "partida": "Elétrica"
