@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-05T10:54:18-03:00",
+  "gerado_em": "2026-12-05T11:00:34-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -15,7 +15,7 @@
     {
       "id": "8710686",
       "slug": "fiat-argo-drive-1-3-2018-8710686",
-      "status": "em_preparacao",
+      "status": "disponivel",
       "titulo": "Fiat Argo 2018",
       "marca": "Fiat",
       "modelo": "Argo",
@@ -40,7 +40,6 @@
         "Limpador traseiro",
         "Retrovisores elétricos",
         "Rodas de liga leve",
-        "Sensor de estacionamento",
         "Travas elétricas",
         "Vidros elétricos",
         "Vidros elétricos Traseiros",
@@ -59,12 +58,27 @@
         "Controle de som no volante"
       ],
       "fotos": [
-        "https://s3.carro57.com.br/FC/3586/8710686_0_W_b40ebc0dd5.jpeg"
+        "https://s3.carro57.com.br/FC/3586/8710686_1_W_e153cf988f.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_0_W_0bd9842e04.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_2_W_dfd6d73f5d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_3_W_b8c502c227.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_10_W_99967f4766.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_15_W_b2e2397f2f.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_4_W_c21a7a56d8.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_17_W_f21ab644e3.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_13_W_725bf58941.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_6_W_a2ae2bf4f8.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_17_W_904a7fe39d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_15_W_44aaf8dba5.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_5_W_1232b7057d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_14_W_e6218730e2.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_17_W_90508bb399.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8710686_7_W_8b5bdf1c46.jpeg"
       ],
-      "descricao": "Fiat Argo 2018, prata, flex, 70.377 km. IPVA Pago, Sensor de estacionamento, Rodas de liga leve, Freios ABS, Airbag motorista, Airbag passageiro, Ar condicionado, Ar quente.",
+      "descricao": "Fiat Argo 2018, prata, flex, 70.377 km. IPVA Pago, Rodas de liga leve, Freios ABS, Airbag motorista, Airbag passageiro, Ar condicionado, Ar quente, Direção Elétrica.",
       "novo_no_estoque": true,
       "destaque": true,
-      "atualizado_em": "2026-12-04T06:41:35-03:00"
+      "atualizado_em": "2026-12-05T07:57:58-03:00"
     },
     {
       "id": "8715251",
@@ -1611,7 +1625,7 @@
       "descricao": "Royal Enfield Meteor 350 Fireball 2022, na cor amarela. Cruiser de estilo clássico e pilotagem confortável, ideal para o dia a dia e para a estrada. Motor monocilíndrico de 349 cc com partida elétrica, câmbio de 5 marchas e freios a disco com ABS. Moto em ótimo estado, pronta para rodar. Venha conferir de perto na Grid Automóveis, no Carlos Prates, em BH.",
       "novo_no_estoque": false,
       "destaque": false,
-      "atualizado_em": "2026-12-05T10:54:18-03:00",
+      "atualizado_em": "2026-12-05T11:00:34-03:00",
       "tipo_veiculo": "moto",
       "cilindrada": "349",
       "partida": "Elétrica"
