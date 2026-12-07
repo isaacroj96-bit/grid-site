@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-07T14:56:14-03:00",
+  "gerado_em": "2026-12-07T15:03:27-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -143,7 +143,7 @@
     {
       "id": "8715654",
       "slug": "fiat-scudo-cargo-td-2023-8715654",
-      "status": "em_preparacao",
+      "status": "disponivel",
       "titulo": "Fiat Scudo 2023",
       "marca": "Fiat",
       "modelo": "Scudo",
@@ -162,6 +162,8 @@
         "Freios ABS",
         "Airbag motorista",
         "Airbag passageiro",
+        "Ar condicionado",
+        "Ar quente",
         "Assistente de partida em rampa",
         "Direção Elétrica",
         "Travas elétricas",
@@ -175,12 +177,25 @@
         "Porta copos"
       ],
       "fotos": [
-        "https://s3.carro57.com.br/FC/3586/8715654_0_W_6e67b1fa76.jpeg"
+        "https://s3.carro57.com.br/FC/3586/8715654_3_W_2835f8b8a2.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_0_W_826a637a0d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_7_W_592b6654e3.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_0_W_2af1df5745.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_10_W_9e69f5d060.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_0_W_72178cfb01.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_4_W_775a2823c1.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_7_W_bd74ebbb52.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_5_W_15043c63fd.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_6_W_e165edd0fc.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_13_W_d095e29d3f.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_11_W_2e62e48e04.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_7_W_3ba4cd31bc.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8715654_12_W_3a3bfb2dc4.jpeg"
       ],
-      "descricao": "Fiat Scudo 2023, branco, diesel, 27.815 km. Freios ABS, Airbag motorista, Airbag passageiro, Assistente de partida em rampa, Direção Elétrica, Travas elétricas, Vidros elétricos, Vidros elétricos Traseiros.",
+      "descricao": "Fiat Scudo 2023, branco, diesel, 27.815 km. Freios ABS, Airbag motorista, Airbag passageiro, Ar condicionado, Ar quente, Assistente de partida em rampa, Direção Elétrica, Travas elétricas.",
       "novo_no_estoque": true,
       "destaque": true,
-      "atualizado_em": "2026-12-01T13:49:39-03:00"
+      "atualizado_em": "2026-12-07T11:56:06-03:00"
     },
     {
       "id": "8710766",
@@ -1422,7 +1437,7 @@
       "descricao": "Royal Enfield Meteor 350 Fireball 2022, na cor amarela. Cruiser de estilo clássico e pilotagem confortável, ideal para o dia a dia e para a estrada. Motor monocilíndrico de 349 cc com partida elétrica, câmbio de 5 marchas e freios a disco com ABS. Moto em ótimo estado, pronta para rodar. Venha conferir de perto na Grid Automóveis, no Carlos Prates, em BH.",
       "novo_no_estoque": false,
       "destaque": false,
-      "atualizado_em": "2026-12-07T14:56:14-03:00",
+      "atualizado_em": "2026-12-07T15:03:27-03:00",
       "tipo_veiculo": "moto",
       "cilindrada": "349",
       "partida": "Elétrica"
