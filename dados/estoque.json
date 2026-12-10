@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-10T13:12:19-03:00",
+  "gerado_em": "2026-12-10T14:39:02-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -718,7 +718,7 @@
     {
       "id": "8721594",
       "slug": "nissan-march-1-0-2018-8721594",
-      "status": "em_preparacao",
+      "status": "disponivel",
       "titulo": "Nissan March 2018",
       "marca": "Nissan",
       "modelo": "March",
@@ -759,12 +759,27 @@
         "Controle de som no volante"
       ],
       "fotos": [
-        "https://s3.carro57.com.br/FC/3586/8721594_0_W_277d8e3fe3.jpeg"
+        "https://s3.carro57.com.br/FC/3586/8721594_16_W_ab37d64ca5.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_9_W_52342ce3a3.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_14_W_a621964667.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_2_W_913264c492.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_3_W_2f48eead70.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_1_W_6ca485a702.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_14_W_f1f1aea61a.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_3_W_11bf59ad53.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_9_W_5848e281c9.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_4_W_bfa88376e2.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_4_W_3d2225cdd9.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_0_W_be25dfb22a.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_3_W_3311a97947.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_3_W_edcc67452d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_9_W_5219f6eb3c.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8721594_6_W_fc9eec837e.jpeg"
       ],
       "descricao": "Nissan March 2018, prata, flex, 79.289 km. IPVA Pago, Sensor de estacionamento, Rodas de liga leve, Freios ABS, Airbag motorista, Airbag passageiro, Ar condicionado, Direção Elétrica.",
       "novo_no_estoque": false,
       "destaque": true,
-      "atualizado_em": "2026-12-02T14:55:23-03:00"
+      "atualizado_em": "2026-12-10T11:35:31-03:00"
     },
     {
       "id": "8423504",
