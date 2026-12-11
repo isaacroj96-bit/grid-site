@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-10T15:20:51-03:00",
+  "gerado_em": "2026-12-11T15:35:49-03:00",
   "loja": {
     "nome": "Grid Automóveis",
     "whatsapp": "5531996011999",
@@ -985,7 +985,7 @@
     {
       "id": "8668895",
       "slug": "renault-sandero-exp16sce-2019-8668895",
-      "status": "em_preparacao",
+      "status": "disponivel",
       "titulo": "Renault Sandero 2019",
       "marca": "Renault",
       "modelo": "Sandero",
@@ -993,7 +993,7 @@
       "ano_fabricacao": 2018,
       "ano_modelo": 2019,
       "km": 113800,
-      "preco": 45900,
+      "preco": 46900,
       "preco_promocional": null,
       "cor": "Prata",
       "combustivel": "Flex",
@@ -1030,12 +1030,27 @@
         "Controle de som no volante"
       ],
       "fotos": [
-        "https://s3.carro57.com.br/FC/3586/8668895_0_W_4b916dceef.jpeg"
+        "https://s3.carro57.com.br/FC/3586/8668895_0_W_a9e918830b.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_0_W_cd215dbcce.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_6_W_60a7896456.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_0_W_15434c315d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_0_W_929754b4d7.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_0_W_8c185faf13.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_7_W_9fa0b4929a.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_11_W_34307f5825.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_6_W_c97dc940a1.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_6_W_86710c67c3.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_15_W_4e75320d35.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_10_W_0f7798b1b2.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_16_W_24a5852363.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_14_W_a881e1044d.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_11_W_11b78f14b3.jpeg",
+        "https://s3.carro57.com.br/FC/3586/8668895_16_W_dd4126e68b.jpeg"
       ],
       "descricao": "Renault Sandero 2019, prata, flex, 113.800 km. IPVA Pago, Multimídia, Sensor de estacionamento, Rodas de liga leve, Freios ABS, Airbag motorista, Airbag passageiro, Ar condicionado.",
       "novo_no_estoque": false,
       "destaque": true,
-      "atualizado_em": "2026-12-02T14:48:08-03:00"
+      "atualizado_em": "2026-12-11T12:05:16-03:00"
     },
     {
       "id": "8621103",
